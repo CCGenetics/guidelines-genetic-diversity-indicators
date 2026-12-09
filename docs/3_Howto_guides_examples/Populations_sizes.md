@@ -86,15 +86,18 @@ Some other cautions to consider when obtaining Nc are:
 
 * Sometimes a count is not the same as the number of reproductive individuals; for example, a count including juveniles, a count of ramets, a count of fruiting bodies, etc.
 
-Census population size **can be available in two forms:**
 
-**Point estimates** quantitative data with or without confidence intervals, as well as round estimates. Examples:
+## Formats for Nc
+
+Census population size **can be available in two formats:**
+
+**Point estimates:** quantitative data with or without confidence intervals, as well as rounded estimates. Examples:
 
 * Point estimate with confidence interval: 300 [250, 400]
 
 * Point estimate without confidence interval: 300
 
-* Round estimates: “expert says around 300” 
+* Rounded estimates: “expert says around 300” 
 
 Point estimates are more often produced by scientific studies or reports where the population size was estimated following a sampling and statistical method, or where it is possible to actually count individuals.
 
@@ -118,13 +121,13 @@ To facilitate participation and conversion of Nc to Ne, we suggest simplifying t
 
 * estimate is a range including both less and greater than 5,000 (e.g. "3,000 to 10,000")
   
-Then, populations noted as having slightly more than 5,000 individuals can be allocated a census size of 5,500. This value is 10% above the minimum threshold value for populations at risk of extinction in the long-term (i.e. Ne 500; Nc 5,000, assuming a 0.1 Ne/Nc ratio). Populations classified as being substantially larger than 5,000 individuals can be assigned a value of 10,000 (double) the minimum threshold. For populations estimated at having a census size just under 5,000, a value of 4,500 can be assigned, being 10% below the minimum threshold; and populations with considerably fewer than 5,000 individuals can be given a value of 500, by similar logic indicating their increased risk of extinction in the short-term (corresponding to Ne = 50). These adjustments are made in the [R scripts](https://ccgenetics.github.io/guidelines-genetic-diversity-indicators/docs/6_Calculations_and_reporting/R_scripts.html) used to process data gathered in a [KOBO form](https://ccgenetics.github.io/guidelines-genetic-diversity-indicators/docs/5_Data_collection/Web_tool.html).
+Populations noted as having slightly more than 5,000 individuals can be allocated a census size of 5,500. This value is 10% above the minimum threshold value for populations at risk of extinction in the long-term (i.e. Ne 500; Nc 5,000, assuming a 0.1 Ne/Nc ratio). Populations classified as being substantially larger than 5,000 individuals can be assigned a value of 10,000 (double) the minimum threshold. For populations estimated at having a census size just under 5,000, a value of 4,500 can be assigned, being 10% below the minimum threshold; and populations with considerably fewer than 5,000 individuals can be given a value of 500, by similar logic indicating their increased risk of extinction in the short-term (corresponding to Ne = 50). These adjustments are made in the [R scripts](https://ccgenetics.github.io/guidelines-genetic-diversity-indicators/docs/6_Calculations_and_reporting/R_scripts.html) used to process data gathered in a [KOBO form](https://ccgenetics.github.io/guidelines-genetic-diversity-indicators/docs/5_Data_collection/Web_tool.html).
 
-### How do I find studies reporting Nc? and Where and how is the Nc reported?
+### How do I find studies reporting Nc? Where and how is the Nc reported?
 
 In animals, the Nc is often estimated by scientific studies or wildlife monitoring which reports an estimate from a model (such as a capture-mark-recapture model). In plants, estimates are more often done by counting actual individuals as part of specific-species monitoring or vegetation surveys, or as an estimate made by counting within given units of area and extrapolating. 
 
-To search, you can use a scientific literature search engine with the species name +  “census population size”, “Nc” or “abundance”. You can also add “capture-mark-recapture” or other methods to your search for animal species. Mainly look into the Abstract or Results sections of literature (especially in Tables) to see if any study reports Nc. For plants, you can also search forestry reports and databases, include the search term “density” (in addition to those listed aboce), as density in a given area is often reported and it can be extrapolated if the inhabited area is known. 
+To search, you can use a scientific literature search engine with the species name +  “census population size”, “Nc” or “abundance”. You can also add “capture-mark-recapture” or other methods to your search for animal species. Mainly look into the Abstract or Results sections of literature (especially in Tables) to see if any study reports Nc. For plants, you can also search forestry reports and databases. Include the search term “density” (in addition to those listed above), as density in a given area is often reported and can be extrapolated from if the inhabited area is known. 
 
 Studies reporting Nc will usually have the Nc values in a table or in the results section. For example, the following text extract from [Becker et al. (2017)](https://www.researchgate.net/publication/325157853_Estimating_the_Population_Size_of_a_Rare_and_Elusive_Species_the_Case_of_Rose's_Mountain_Toadlet):
 
